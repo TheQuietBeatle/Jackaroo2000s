@@ -1,0 +1,20 @@
+.root{
+	-fx-background-color: "BISQUE" ;  
+	
+}
+
+.label{
+	-fx-font-size: 64 ;
+	-fx-font-family: "Gloucester MT Extra Condensed" ;
+	-fx-text-fill: "Orange" ;
+}
+
+#titlelabel{
+	
+	-fx-font-size: 64 ;
+	-fx-font-family: "Gloucester MT Extra Condensed" ;
+	-fx-text-fill: "Black" ;
+} 
+.button {
+	-fx-text-fill: "Black" ;
+} 
